@@ -1,5 +1,3 @@
-# Why
-
 Currently the PX4 releases with a .px4 file extension are in a special format and not suitable for directly flashing to a flight controller.  `.px4` files are JSON formatted.
 
 To extract the binary image suitable for flashing via DFU the following script can be used.
