@@ -1,3 +1,3 @@
 Welcome to the SSBL wiki!
 
-[Extracting binary images from PX4 releases](extract-binary-image-form-px4-releases)
+[HOWTO Extract a binary image from a PX4 release file](HOWTO-Extract-a-binary-image-from-a-PX4-release-file)
